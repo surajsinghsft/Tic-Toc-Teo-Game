@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>SFT</h1>
+    <div class="controls">
+      <div>
+        <label class="muted">Mode:</label>
+        <select id="mode" class="btn small" style="appearance:none">
+          <option value="pvp">2 Players</option>
+          <option value="cpu">Vs CPU</option>
+        </select>
+      </div>
+
+      <div id="firstPickWrap">
+        <label class="muted">First:</label>
+        <select id="first" class="btn small">
+          <option value="S">S</option>
+          <option value="K">K</option>
+        </select>
+      </div>
+
+      <button id="restart" class="btn">Restart</button>
+      <div class="status" id="status">Turn: <strong id="turn">S</strong></div>
+    </div>
+
+    <div class="board" id="board" aria-label="Tic Tac Toe board">
+      <!-- 9 cells inserted by JS -->
+    </div>
+
+    <div class="meta">
+      <div class="muted">Simple, responsive. CPU uses perfect play (minimax).</div>
+      <div style="margin-left:auto" class="muted">Made for you ❤️</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
